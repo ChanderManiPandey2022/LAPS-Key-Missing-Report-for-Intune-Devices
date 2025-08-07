@@ -1,0 +1,11 @@
+.SYNOPSIS
+LAPS Key Missing Report for Intune Devices_Reporting Script
+
+.DESCRIPTION
+This script checks for the presence of a Local Administrator Password Solution (LAPS) key for each device in Microsoft Intune using Microsoft Graph API. 
+It summarizes the total number of devices, those with and without LAPS keys, and displays compliance status with a percentage report.
+
+
+Script Location : 
+
+
