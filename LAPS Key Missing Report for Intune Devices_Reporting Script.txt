@@ -8,4 +8,7 @@ It summarizes the total number of devices, those with and without LAPS keys, and
 
 Script Location : 
 
+https://github.com/ChanderManiPandey2022/LAPS-Key-Missing-Report-for-Intune-Devices/releases/download/v1.0.0/LAPS.Key.Missing.Report.for.Intune.Devices_Reporting.Script.ps1
+
+
 
